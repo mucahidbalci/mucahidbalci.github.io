@@ -19,6 +19,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 
     <style>
+        /* Popular card glow animation */
+.popular-card {
+    animation: popularGlow 3s ease-in-out infinite;
+}
+@keyframes popularGlow {
+    0%, 100% { box-shadow: 0 0 60px rgba(16, 185, 129, 0.25), 0 20px 40px rgba(0,0,0,0.3); }
+    50% { box-shadow: 0 0 80px rgba(16, 185, 129, 0.4), 0 20px 40px rgba(0,0,0,0.3); }
+}
+
+@media (max-width: 768px) {
+    .popular-card {
+        transform: scale(1) !important;
+    }
+}
+
+/* FAQ hover */
+.faq-item:hover {
+    border-color: rgba(16, 185, 129, 0.3) !important;
+}
         :root {
             --bg-dark: #050706;
             --text-white: #ffffff;
@@ -314,6 +333,7 @@
                 <a href="#ventures" data-tr="Girişimler" data-en="Ventures" data-es="Empresas" data-ar="الأعمال">Girişimler</a>
                 <a href="#expertise" data-tr="Yetenekler" data-en="Skills" data-es="Habilidades" data-ar="المهارات">Yetenekler</a>
                 <a href="#fiyatlar" data-tr="Fiyatlar" data-en="Pricing" data-es="Precios" data-ar="الأسعار">Fiyatlar</a>
+                <a href="#sss" data-tr="SSS" data-en="FAQ" data-es="FAQ" data-ar="الأسئلة الشائعة">SSS</a>
                 <a href="#contact" data-tr="İletişim" data-en="Contact" data-es="Contacto" data-ar="اتصل">İletişim</a>
 
                 <div class="lang-dropdown">
@@ -595,58 +615,161 @@
         </div>
     </section>
         <section id="fiyatlar" style="background: rgba(255,255,255,0.02);">
-        <div class="container">
-            <span class="section-label reveal" data-tr="Fiyatlar" data-en="Pricing" data-es="Precios" data-ar="الأسعار">Fiyatlar</span>
-            <h2 class="section-title reveal" data-tr="Web Tasarım Paketleri" data-en="Web Design Packages" data-es="Paquetes de Diseño Web" data-ar="باقات تصميم الويب">Web Tasarım Paketleri</h2>
-            <p class="reveal" style="color: var(--text-neutral); max-width: 600px; margin-bottom: 3rem;" data-tr="İşletmenizin boyutuna ve ihtiyacına göre seçebileceğiniz şeffaf fiyatlandırmalar." data-en="Transparent pricing you can choose based on your business size and needs." data-es="Precios transparentes según el tamaño y necesidades de tu negocio." data-ar="أسعار شفافة يمكنك اختيارها بناءً على حجم ومتطلبات عملك.">İşletmenizin boyutuna ve ihtiyacına göre seçebileceğiniz şeffaf fiyatlandırmalar.</p>
-            <div class="grid-3" style="margin-top: 3rem;">
-                <div class="card reveal">
-                    <span class="tag" data-tr="Küçük İşletmeler" data-en="Small Businesses" data-es="Pequeñas Empresas" data-ar="الشركات الصغيرة">Küçük İşletmeler</span>
-                    <h3 data-tr="Starter" data-en="Starter" data-es="Inicial" data-ar="البدء">Starter</h3>
-                    <div style="font-size: 2rem; font-weight: 800; color: var(--text-white); margin: 1rem 0;">2.500 TL</div>
-                    <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Tek seferlik ödeme" data-en="One-time payment" data-es="Pago único" data-ar="دفع لمرة واحدة">Tek seferlik ödeme</p>
-                    <ul style="color: var(--text-neutral); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.75rem;">✓ Tek sayfalık modern site</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Mobil uyumlu (responsive)</li>
-                        <li style="margin-bottom: 0.75rem;">✓ İletişim formu</li>
-                        <li style="margin-bottom: 0.75rem;">✓ WhatsApp entegrasyonu</li>
-                        <li style="margin-bottom: 0.75rem;">✓ 7 gün içinde teslim</li>
-                    </ul>
-                    <a href="#contact" class="btn" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر">Seç</a>
+    <div class="container">
+        <span class="section-label reveal" data-tr="Fiyatlar" data-en="Pricing" data-es="Precios" data-ar="الأسعار">Fiyatlar</span>
+        <h2 class="section-title reveal" data-tr="Web Tasarım Paketleri" data-en="Web Design Packages" data-es="Paquetes de Diseño Web" data-ar="باقات تصميم الويب">Web Tasarım Paketleri</h2>
+        <p class="reveal" style="color: var(--text-neutral); max-width: 600px; margin-bottom: 3rem;" data-tr="İşletmenizin boyutuna ve ihtiyacına göre seçebileceğiniz şeffaf fiyatlandırmalar." data-en="Transparent pricing you can choose based on your business size and needs." data-es="Precios transparentes según el tamaño y necesidades de tu negocio." data-ar="أسعار شفافة يمكنك اختيارها بناءً على حجم ومتطلبات عملك.">İşletmenizin boyutuna ve ihtiyacına göre seçebileceğiniz şeffaf fiyatlandırmalar.</p>
+        
+        <div class="grid-3" style="margin-top: 3rem;">
+            <!-- STARTER -->
+            <div class="card reveal">
+                <span class="tag" data-tr="Küçük İşletmeler" data-en="Small Businesses" data-es="Pequeñas Empresas" data-ar="الشركات الصغيرة">Küçük İşletmeler</span>
+                <h3 data-tr="Starter" data-en="Starter" data-es="Inicial" data-ar="البدء">Starter</h3>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--text-white); margin: 1rem 0;">₺2.500</div>
+                <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Tek seferlik ödeme" data-en="One-time payment" data-es="Pago único" data-ar="دفع لمرة واحدة">Tek seferlik ödeme</p>
+                <ul style="color: var(--text-neutral); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;">✓ Tek sayfalık modern site</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Mobil uyumlu (responsive)</li>
+                    <li style="margin-bottom: 0.75rem;">✓ İletişim formu</li>
+                    <li style="margin-bottom: 0.75rem;">✓ WhatsApp entegrasyonu</li>
+                    <li style="margin-bottom: 0.75rem;">✓ 7 gün içinde teslim</li>
+                </ul>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <a href="#contact" class="btn package-select" data-package="Starter" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر" style="width: 100%; justify-content: center; margin-top: 0;">Seç</a>
+                    <a href="https://wa.me/905555555555?text=Merhaba%2C%20Starter%20paketi%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn" style="width: 100%; justify-content: center; margin-top: 0; background: #25D366; color: #fff;" data-tr="WhatsApp'tan Sor" data-en="Ask on WhatsApp" data-es="Preguntar en WhatsApp" data-ar="اسأل على واتساب">WhatsApp'tan Sor</a>
                 </div>
-                <div class="card reveal reveal-delay-1" style="border-color: rgba(16, 185, 129, 0.4); background: rgba(16, 185, 129, 0.08);">
-                    <span class="tag" data-tr="En Popüler" data-en="Most Popular" data-es="Más Popular" data-ar="الأكثر شعبية">En Popüler</span>
-                    <h3 data-tr="Professional" data-en="Professional" data-es="Profesional" data-ar="المحترف">Professional</h3>
-                    <div style="font-size: 2rem; font-weight: 800; color: var(--text-white); margin: 1rem 0;">5.000 TL</div>
-                    <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Tek seferlik ödeme" data-en="One-time payment" data-es="Pago único" data-ar="دفع لمرة واحدة">Tek seferlik ödeme</p>
-                    <ul style="color: var(--text-neutral); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.75rem;">✓ Çok sayfalık site</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Shopier / PayTR entegrasyonu</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Ürün katalogu (20 ürün+)</li>
-                        <li style="margin-bottom: 0.75rem;">✓ SEO temel ayarları</li>
-                        <li style="margin-bottom: 0.75rem;">✓ 2 hafta teknik destek</li>
-                    </ul>
-                    <a href="#contact" class="btn" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر">Seç</a>
-                </div>
-                                <div class="card reveal reveal-delay-2">
-                    <span class="tag" data-tr="Özel Müşteriler" data-en="Custom Clients" data-es="Clientes Personalizados" data-ar="العملاء المخصصون">Özel Müşteriler</span>
-                    <h3 data-tr="E-Ticaret" data-en="E-Commerce" data-es="Comercio Electrónico" data-ar="التجارة الإلكترونية">E-Ticaret</h3>
-                    <div style="font-size: 1.5rem; font-weight: 800; color: var(--accent-gold); margin: 1rem 0;">Özel Teklif</div>
-                    <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Projenin büyüklüğüne ve harcanan zamana göre değişir" data-en="Varies based on project size and time spent" data-es="Varía según el tamaño del proyecto y el tiempo invertido" data-ar="تتباين حسب حجم المشروع والوقت المستغرق">Projenin büyüklüğüne ve harcanan zamana göre değişir</p>
-                    <ul style="color: var(--text-neutral); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
-                        <li style="margin-bottom: 0.75rem;">✓ Özelleştirilmiş e-ticaret altyapısı</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Sipariş ve envanter yönetimi</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Kargo entegrasyonu</li>
-                        <li style="margin-bottom: 0.75rem;">✓ 1 ay teknik destek</li>
-                        <li style="margin-bottom: 0.75rem;">✓ Özel dashboard</li>
-                    </ul>
-                    <a href="#contact" class="btn" data-tr="Teklif Al" data-en="Get Quote" data-es="Obtener Cotización" data-ar="احصل على عرض">Teklif Al</a>
-                </div>
-
             </div>
-            <p class="reveal" style="color: var(--text-neutral); font-size: 0.85rem; text-align: center; margin-top: 2rem;" data-tr="Özel ihtiyaçlarınız için özel teklif alabilirsiniz." data-en="Custom quotes available for special requirements." data-es="Cotizaciones personalizadas disponibles para requisitos especiales." data-ar="عروض الأسعار المخصصة متاحة للمتطلبات الخاصة.">Özel ihtiyaçlarınız için özel teklif alabilirsiniz.</p>
+
+            <!-- PROFESSIONAL (EN POPÜLER - ÖNE ÇIKARILMIŞ) -->
+            <div class="card reveal reveal-delay-1 popular-card" style="border-color: var(--accent); background: rgba(16, 185, 129, 0.08); transform: scale(1.05); box-shadow: 0 0 60px rgba(16, 185, 129, 0.25), 0 20px 40px rgba(0,0,0,0.3); position: relative; overflow: visible;">
+                <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--accent), var(--accent-gold)); color: var(--bg-dark); font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.15em; padding: 6px 18px; border-radius: 99px; white-space: nowrap; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.5);" data-tr="EN POPÜLER" data-en="MOST POPULAR" data-es="MÁS POPULAR" data-ar="الأكثر شعبية">EN POPÜLER</div>
+                <span class="tag" data-tr="Büyüyen İşletmeler" data-en="Growing Businesses" data-es="Empresas en Crecimiento" data-ar="الشركات النامية">Büyüyen İşletmeler</span>
+                <h3 data-tr="Professional" data-en="Professional" data-es="Profesional" data-ar="المحترف">Professional</h3>
+                <div style="font-size: 2rem; font-weight: 800; color: var(--accent); margin: 1rem 0;">₺5.000</div>
+                <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Tek seferlik ödeme" data-en="One-time payment" data-es="Pago único" data-ar="دفع لمرة واحدة">Tek seferlik ödeme</p>
+                <ul style="color: var(--text-white); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;">✓ Çok sayfalık site</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Shopier / PayTR entegrasyonu</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Ürün katalogu (20 ürün+)</li>
+                    <li style="margin-bottom: 0.75rem;">✓ SEO temel ayarları</li>
+                    <li style="margin-bottom: 0.75rem;">✓ 2 hafta teknik destek</li>
+                </ul>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <a href="#contact" class="btn package-select" data-package="Professional" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر" style="width: 100%; justify-content: center; margin-top: 0; background: var(--accent); color: var(--bg-dark);">Seç</a>
+                    <a href="https://wa.me/905542061603?text=Merhaba%2C%20Professional%20paketi%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn" style="width: 100%; justify-content: center; margin-top: 0; background: #25D366; color: #fff;" data-tr="WhatsApp'tan Sor" data-en="Ask on WhatsApp" data-es="Preguntar en WhatsApp" data-ar="اسأل على واتساب">WhatsApp'tan Sor</a>
+                </div>
+            </div>
+
+            <!-- E-TİCARET -->
+            <div class="card reveal reveal-delay-2">
+                <span class="tag" data-tr="Özel Müşteriler" data-en="Custom Clients" data-es="Clientes Personalizados" data-ar="العملاء المخصصون">Özel Müşteriler</span>
+                <h3 data-tr="E-Ticaret" data-en="E-Commerce" data-es="Comercio Electrónico" data-ar="التجارة الإلكترونية">E-Ticaret</h3>
+                <div style="font-size: 1.5rem; font-weight: 800; color: var(--accent-gold); margin: 1rem 0;" data-tr="Özel Teklif" data-en="Custom Quote" data-es="Cotización Personalizada" data-ar="عرض مخصص">Özel Teklif</div>
+                <p style="color: var(--text-neutral); font-size: 0.85rem; margin-bottom: 1.5rem;" data-tr="Projenin büyüklüğüne ve harcanan zamana göre değişir" data-en="Varies based on project size and time spent" data-es="Varía según el tamaño del proyecto y el tiempo invertido" data-ar="تتباين حسب حجم المشروع والوقت المستغرق">Projenin büyüklüğüne ve harcanan zamana göre değişir</p>
+                <ul style="color: var(--text-neutral); font-size: 0.9rem; margin-bottom: 2rem; list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem;">✓ Özelleştirilmiş e-ticaret altyapısı</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Sipariş ve envanter yönetimi</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Kargo entegrasyonu</li>
+                    <li style="margin-bottom: 0.75rem;">✓ 1 ay teknik destek</li>
+                    <li style="margin-bottom: 0.75rem;">✓ Özel dashboard</li>
+                </ul>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <a href="#contact" class="btn package-select" data-package="E-Ticaret" data-tr="Teklif Al" data-en="Get Quote" data-es="Obtener Cotización" data-ar="احصل على عرض" style="width: 100%; justify-content: center; margin-top: 0;">Teklif Al</a>
+                    <a href="https://wa.me/905555555555?text=Merhaba%2C%20E-Ticaret%20paketi%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn" style="width: 100%; justify-content: center; margin-top: 0; background: #25D366; color: #fff;" data-tr="WhatsApp'tan Sor" data-en="Ask on WhatsApp" data-es="Preguntar en WhatsApp" data-ar="اسأل على واتساب">WhatsApp'tan Sor</a>
+                </div>
+            </div>
         </div>
-    </section>
+
+        <!-- BAKIM PAKETLERİ -->
+        <div style="margin-top: 5rem;">
+            <h3 class="reveal" style="text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.5rem;" data-tr="Bakım & Destek Paketleri" data-en="Maintenance & Support Packages" data-es="Paquetes de Mantenimiento y Soporte" data-ar="باقات الصيانة والدعم">Bakım & Destek Paketleri</h3>
+            <p class="reveal" style="color: var(--text-neutral); text-align: center; max-width: 600px; margin: 0 auto 3rem;" data-tr="Siteniz yayınlandıktan sonra da yanınızdayız. Güncelleme, güvenlik ve performans için düzenli bakım." data-en="We're with you even after your site is live. Regular maintenance for updates, security, and performance." data-es="Estamos contigo incluso después de que tu sitio esté en vivo." data-ar="نحن معك حتى بعد نشر موقعك.">Siteniz yayınlandıktan sonra da yanınızdayız. Güncelleme, güvenlik ve performans için düzenli bakım.</p>
+            
+            <div class="grid-2" style="max-width: 800px; margin: 0 auto;">
+                <div class="card reveal">
+                    <span class="tag" data-tr="Aylık" data-en="Monthly" data-es="Mensual" data-ar="شهري">Aylık</span>
+                    <h3 data-tr="Aylık Bakım" data-en="Monthly Maintenance" data-es="Mantenimiento Mensual" data-ar="الصيانة الشهرية">Aylık Bakım</h3>
+                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--text-white); margin: 1rem 0;">₺500<span style="font-size: 1rem; color: var(--text-neutral); font-weight: 400;"> / ay</span></div>
+                    <ul style="color: var(--text-neutral); font-size: 0.9rem; list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.75rem;">✓ İçerik güncellemeleri</li>
+                        <li style="margin-bottom: 0.75rem;">✓ Güvenlik yamaları</li>
+                        <li style="margin-bottom: 0.75rem;">✓ Yedekleme</li>
+                        <li style="margin-bottom: 0.75rem;">✓ Performans optimizasyonu</li>
+                        <li style="margin-bottom: 0.75rem;">✓ Öncelikli destek</li>
+                    </ul>
+                    <a href="#contact" class="btn package-select" data-package="Aylık Bakım" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر" style="width: 100%; justify-content: center; margin-top: 1.5rem;">Seç</a>
+                </div>
+                <div class="card reveal reveal-delay-1" style="border-color: var(--accent-gold); background: rgba(244, 199, 125, 0.05);">
+                    <span class="tag" style="border-color: rgba(244, 199, 125, 0.5); color: var(--accent-gold);" data-tr="Yıllık - %17 Tasarruf" data-en="Yearly - 17% Savings" data-es="Anual - 17% Ahorro" data-ar="سنوي - توفير 17%">Yıllık - %17 Tasarruf</span>
+                    <h3 data-tr="Yıllık Bakım" data-en="Yearly Maintenance" data-es="Mantenimiento Anual" data-ar="الصيانة السنوية">Yıllık Bakım</h3>
+                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--accent-gold); margin: 1rem 0;">₺5.000<span style="font-size: 1rem; color: var(--text-neutral); font-weight: 400;"> / yıl</span></div>
+                    <ul style="color: var(--text-neutral); font-size: 0.9rem; list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.75rem;">✓ Aylık bakımın tüm özellikleri</li>
+                        <li style="margin-bottom: 0.75rem;">✓ 2 ay ücretsiz</li>
+                        <li style="margin-bottom: 0.75rem;">✓ SEO aylık raporu</li>
+                        <li style="margin-bottom: 0.75rem;">✓ Analitik dashboard</li>
+                        <li style="margin-bottom: 0.75rem;">✓ 7/24 acil destek</li>
+                    </ul>
+                    <a href="#contact" class="btn package-select" data-package="Yıllık Bakım" data-tr="Seç" data-en="Choose" data-es="Elegir" data-ar="اختر" style="width: 100%; justify-content: center; margin-top: 1.5rem; background: var(--accent-gold); color: var(--bg-dark);">Seç</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="reveal" style="color: var(--text-neutral); font-size: 0.85rem; text-align: center; margin-top: 3rem;" data-tr="Özel ihtiyaçlarınız için özel teklif alabilirsiniz." data-en="Custom quotes available for special requirements." data-es="Cotizaciones personalizadas disponibles para requisitos especiales." data-ar="عروض الأسعار المخصصة متاحة للمتطلبات الخاصة.">Özel ihtiyaçlarınız için özel teklif alabilirsiniz.</p>
+    </div>
+</section>
+
+<!-- SSS BÖLÜMÜ -->
+<section id="sss" style="background: rgba(0,0,0,0.3);">
+    <div class="container" style="max-width: 800px;">
+        <span class="section-label reveal" data-tr="SSS" data-en="FAQ" data-es="FAQ" data-ar="الأسئلة الشائعة">SSS</span>
+        <h2 class="section-title reveal" data-tr="Sık Sorulan Sorular" data-en="Frequently Asked Questions" data-es="Preguntas Frecuentes" data-ar="الأسئلة الشائعة">Sık Sorulan Sorular</h2>
+        
+        <div style="margin-top: 3rem; display: flex; flex-direction: column; gap: 1rem;">
+            <div class="faq-item reveal" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Ödeme nasıl yapılır?" data-en="How is payment made?" data-es="¿Cómo se realiza el pago?" data-ar="كيف يتم الدفع؟">Ödeme nasıl yapılır?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Havale/EFT, kredi kartı (Shopier/PayTR üzerinden) veya taksitli ödeme seçenekleri mevcuttur. Proje başlamadan önce %50 ön ödeme, teslimatta kalan %50 alınır." data-en="Bank transfer, credit card (via Shopier/PayTR) or installment payment options are available. 50% advance payment before the project starts, remaining 50% upon delivery." data-es="Transferencia bancaria, tarjeta de crédito (a través de Shopier/PayTR) o pago a plazos. 50% de anticipo antes de comenzar, 50% restante al entregar." data-ar="التحويل البنكي أو البطاقة الائتمانية (عبر Shopier/PayTR) أو الدفع بالتقسيط. 50% مقدم قبل بدء المشروع و50% عند التسليم.">Havale/EFT, kredi kartı (Shopier/PayTR üzerinden) veya taksitli ödeme seçenekleri mevcuttur. Proje başlamadan önce %50 ön ödeme, teslimatta kalan %50 alınır.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal reveal-delay-1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Teslimat süresi ne kadar?" data-en="How long is the delivery time?" data-es="¿Cuánto tiempo tarda la entrega?" data-ar="كم مدة التسليم؟">Teslimat süresi ne kadar?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Starter paket: 7 gün. Professional paket: 2 hafta. E-Ticaret: proje kapsamına göre 3-6 hafta. Acil projeler için ek ücret karşılığı hızlandırılmış teslimat mümkündür." data-en="Starter package: 7 days. Professional package: 2 weeks. E-Commerce: 3-6 weeks depending on scope. Expedited delivery available for an additional fee." data-es="Paquete Starter: 7 días. Professional: 2 semanas. E-Commerce: 3-6 semanas según el alcance." data-ar="باقة Starter: 7 أيام. Professional: أسبوعان. E-Commerce: 3-6 أسابيع حسب النطاق.">Starter paket: 7 gün. Professional paket: 2 hafta. E-Ticaret: proje kapsamına göre 3-6 hafta. Acil projeler için ek ücret karşılığı hızlandırılmış teslimat mümkündür.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal reveal-delay-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Revizyon hakkım var mı?" data-en="Do I have revision rights?" data-es="¿Tengo derecho a revisiones?" data-ar="هل لدي حق التعديل؟">Revizyon hakkım var mı?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Evet! Her paket 2 ücretsiz revizyon hakkı içerir. Ek revizyonlar saatlik ücretlendirme ile yapılır. Amacım, tam istediğiniz siteyi teslim etmek." data-en="Yes! Each package includes 2 free revisions. Additional revisions are charged hourly. My goal is to deliver exactly what you want." data-es="¡Sí! Cada paquete incluye 2 revisiones gratuitas. Las revisiones adicionales se cobran por hora." data-ar="نعم! كل باقة تتضمن تعديلين مجانيين. التعديلات الإضافية تُحسب بالساعة.">Evet! Her paket 2 ücretsiz revizyon hakkı içerir. Ek revizyonlar saatlik ücretlendirme ile yapılır. Amacım, tam istediğiniz siteyi teslim etmek.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Domain & hosting dahil mi?" data-en="Are domain & hosting included?" data-es="¿El dominio y hosting están incluidos?" data-ar="هل الدومين والاستضافة مشمولان؟">Domain & hosting dahil mi?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Hayır, domain ve hosting müşteri tarafından sağlanır. Ancak ücretsiz danışmanlık ile en uygun çözümü birlikte seçeriz. GitHub Pages (ücretsiz) veya uygun hosting sağlayıcıları öneririm." data-en="No, domain and hosting are provided by the client. However, with free consultation we choose the best solution together. I recommend GitHub Pages (free) or suitable hosting providers." data-es="No, el dominio y hosting los proporciona el cliente. Sin embargo, con consultoría gratuita elegimos la mejor solución juntos." data-ar="لا، الدومين والاستضافة يوفرها العميل. لكن باستشارة مجانية نختار الحل الأنسب معًا.">Hayır, domain ve hosting müşteri tarafından sağlanır. Ancak ücretsiz danışmanlık ile en uygun çözümü birlikte seçeriz. GitHub Pages (ücretsiz) veya uygun hosting sağlayıcıları öneririm.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal reveal-delay-1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Site tesliminden sonra destek veriyor musunuz?" data-en="Do you provide support after delivery?" data-es="¿Ofrecen soporte después de la entrega?" data-ar="هل تقدمون دعمًا بعد التسليم؟">Site tesliminden sonra destek veriyor musunuz?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Evet! Starter pakette 1 hafta, Professional pakette 2 hafta, E-Ticaret'te 1 ay ücretsiz teknik destek veririm. Sonrasında aylık veya yıllık bakım paketlerimizi öneririm." data-en="Yes! 1 week free support for Starter, 2 weeks for Professional, 1 month for E-Commerce. After that, I recommend our monthly or yearly maintenance packages." data-es="¡Sí! 1 semana de soporte gratuito para Starter, 2 semanas para Professional, 1 mes para E-Commerce." data-ar="نعم! أسبوع دعم مجاني لـ Starter، أسبوعان لـ Professional، شهر لـ E-Commerce.">Evet! Starter pakette 1 hafta, Professional pakette 2 hafta, E-Ticaret'te 1 ay ücretsiz teknik destek veririm. Sonrasında aylık veya yıllık bakım paketlerimizi öneririm.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal reveal-delay-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; transition: all 0.3s;">
+                <button class="faq-question" style="width: 100%; padding: 1.5rem; background: none; border: none; color: var(--text-white); font-size: 1rem; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-family: inherit;" data-tr="Kaynak kodları teslim ediliyor mu?" data-en="Are source codes delivered?" data-es="¿Se entregan los códigos fuente?" data-ar="هل يتم تسليم الكود المصدري؟">Kaynak kodları teslim ediliyor mu?<span class="faq-icon" style="font-size: 1.5rem; color: var(--accent); transition: transform 0.3s;">+</span></button>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; padding: 0 1.5rem;">
+                    <p style="color: var(--text-neutral); line-height: 1.7; padding-bottom: 1.5rem;" data-tr="Evet, tüm paketlerde temiz, yorumlanmış kaynak kodları ve kullanım dokümantasyonu teslim edilir. Kod tamamen size aittir." data-en="Yes, all packages include clean, commented source code and usage documentation. The code belongs entirely to you." data-es="Sí, todos los paquetes incluyen código fuente limpio y comentado con documentación. El código es completamente tuyo." data-ar="نعم، جميع الباقات تتضمن كودًا مصدريًا نظيفًا ومعلقًا مع توثيق الاستخدام. الكود ملكك بالكامل.">Evet, tüm paketlerde temiz, yorumlanmış kaynak kodları ve kullanım dokümantasyonu teslim edilir. Kod tamamen size aittir.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 <section id="contact" class="contact-section">
 
@@ -884,6 +1007,44 @@
 
         function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('open'); }
         document.querySelectorAll('.nav-links a').forEach(link => { link.addEventListener('click', () => { document.getElementById('navLinks').classList.remove('open'); }); });
+        // Paket seçimi - Form subject otomatik doldurma
+document.querySelectorAll('.package-select').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+        const packageName = this.getAttribute('data-package');
+        setTimeout(() => {
+            const subjectInput = document.getElementById('subject');
+            if (subjectInput) {
+                subjectInput.value = packageName + ' paketi hakkında bilgi almak istiyorum.';
+                subjectInput.focus();
+                subjectInput.style.borderColor = 'var(--accent)';
+                subjectInput.style.boxShadow = '0 0 0 3px rgba(16, 185, 129, 0.2)';
+                setTimeout(() => {
+                    subjectInput.style.borderColor = '';
+                    subjectInput.style.boxShadow = '';
+                }, 2000);
+            }
+        }, 800);
+    });
+});
+
+// SSS Accordion
+document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', function() {
+        const answer = this.nextElementSibling;
+        const icon = this.querySelector('.faq-icon');
+        const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+        
+        // Tümünü kapat
+        document.querySelectorAll('.faq-answer').forEach(a => a.style.maxHeight = '0');
+        document.querySelectorAll('.faq-icon').forEach(i => { i.textContent = '+'; i.style.transform = 'rotate(0deg)'; });
+        
+        if (!isOpen) {
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+            icon.textContent = '−';
+            icon.style.transform = 'rotate(180deg)';
+        }
+    });
+});
     </script>
 </body>
 </html>
